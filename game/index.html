@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Court — a river duel in cards</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="stage" aria-label="Lantern Court card game">
+  <aside id="rail">
+    <div id="brand">
+      <div id="brand-mark">✦</div>
+      <div>
+        <h1>Lantern Court</h1>
+        <p id="campaign-line">Duel 1 of 3 · Score 0</p>
+      </div>
+    </div>
+
+    <section id="foe-panel" class="hero-panel" data-target-face="foe">
+      <div class="hero-top">
+        <div>
+          <h2 id="foe-name">Opponent</h2>
+          <p id="foe-title"></p>
+        </div>
+        <div class="life-orb" id="foe-life">22</div>
+      </div>
+      <div id="intent-box">
+        <span id="intent-shape">●</span>
+        <div>
+          <strong>Telegraphed intent</strong>
+          <p id="intent-text">—</p>
+        </div>
+      </div>
+      <p class="pile-line" id="foe-piles"></p>
+    </section>
+
+    <section id="log-box" aria-live="polite">
+      <h3>River log</h3>
+      <ul id="log"></ul>
+    </section>
+
+    <section id="you-panel" class="hero-panel">
+      <div class="hero-top">
+        <div>
+          <h2>You</h2>
+          <p>Challenger of the Ninth River</p>
+        </div>
+        <div class="life-orb yours" id="you-life">24</div>
+      </div>
+      <p class="pile-line" id="you-piles"></p>
+    </section>
+
+    <div id="controls">
+      <button id="end-turn" type="button">End turn ⏎</button>
+      <div class="control-row">
+        <button id="help-btn" type="button">Help (H)</button>
+        <button id="mute-btn" type="button">Sound on (M)</button>
+        <button id="pause-btn" type="button">Pause (P)</button>
+      </div>
+      <p id="hint">Pick a card, then a glowing target.</p>
+    </div>
+  </aside>
+
+  <main id="table">
+    <div id="foe-hand" aria-label="Opponent hand"></div>
+    <div id="foe-board" class="board-row" aria-label="Opponent board"></div>
+    <div id="river-strip">
+      <span id="round-line">Round 1</span>
+      <span id="energy-line" aria-label="Energy"></span>
+      <span id="chain-line"></span>
+      <span id="turn-line">Your turn</span>
+    </div>
+    <div id="you-board" class="board-row" aria-label="Your board"></div>
+    <div id="you-hand" aria-label="Your hand"></div>
+  </main>
+
+  <div id="fx-layer"></div>
+  <div id="overlay"></div>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
